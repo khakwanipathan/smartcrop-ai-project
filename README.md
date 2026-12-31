@@ -3,7 +3,7 @@
 
 ## Summary
 
-## SmartCrop AI is a mobile-first image classification tool designed to help smallholder farmers detect crop diseases early using just a smartphone camera. By identifying leaf infections in their initial stages and providing simple, actionable treatment advice in local languages, the system helps prevent widespread crop loss and reduces unnecessary pesticide use.
+ SmartCrop AI is a mobile-first image classification tool designed to help smallholder farmers detect crop diseases early using just a smartphone camera. By identifying leaf infections in their initial stages and providing simple, actionable treatment advice in local languages, the system helps prevent widespread crop loss and reduces unnecessary pesticide use.
 
 ## Background
 
