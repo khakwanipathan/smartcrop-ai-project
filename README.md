@@ -1,4 +1,4 @@
-SmartCrop AI: Early Plant Disease Detection for Smallholder Farmers
+# SmartCrop AI: Early Plant Disease Detection for Smallholder Farmers
 
 
 Summary
